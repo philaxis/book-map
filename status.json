@@ -1,0 +1,12 @@
+{
+ "state": "done",
+ "ok": true,
+ "trigger": "daily",
+ "requestedAt": null,
+ "startedAt": "2027-01-02T19:00:05Z",
+ "finishedAt": "2027-01-02T19:01:39Z",
+ "newBooks": 0,
+ "costUsd": 0.0,
+ "maxCostUsd": 1.0,
+ "message": ""
+}
